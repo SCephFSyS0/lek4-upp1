@@ -1,0 +1,30 @@
+
+body {
+    background-image: url(./img/showcase.jpg);
+}
+
+#topH {
+    font-family: "Roboto Mono", monospace;
+    text-align: center;
+    color: blue;
+    background-color: yellow;
+}
+
+.artikel {
+    border: 1px solid black;
+    background-color: lightgrey;
+    margin: 20px;
+}
+
+.dh2{
+    text-align: center;
+}
+
+.text {
+    padding-left: 50px;
+    padding-right: 50px;
+}
+
+.db {
+    margin-left: 150px;
+}
